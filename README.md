@@ -1,5 +1,9 @@
 # 🚘 Insurance Claim Classification
 
+## 🌐 Live Demo
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://insurance-claim-classification-onder.streamlit.app)
+
 A machine learning project designed to predict vehicle insurance
 claims using customer demographics, policy information, and vehicle
 characteristics.
